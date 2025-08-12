@@ -1,0 +1,109 @@
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield; 
+}
+
+input[type=number] {
+  font-size: 24px;
+  width: 60px;
+  text-align: center;
+}
+
+#title-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background-color: #ffc966;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+  z-index: 1000;
+  -webkit-app-region: drag;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+#title-text {
+  font-family: Archivo;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+#close-btn {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  padding: 4px;
+  border-radius: 4px;
+  -webkit-app-region: no-drag;
+}
+
+/* #close-btn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+} */
+
+#close-btn img {
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+#main-content {
+  margin-top: 70px;
+}
+
+/* background */
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: #9DBBD5;
+    color: white;
+    margin: 0;
+    /* padding-top: 100px; */
+    /* padding-bottom: 100px; */
+}
+
+/* running timer  */
+#timer {
+  font-size: 48px;
+  margin: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* timer input div */
+#input-area {
+  font-size: 50px;
+  color: #ffffff;
+  /* margin-bottom: 0px; */
+}
+
+/* input box  */
+#input-area input {
+  width: 60px;
+  font-size: 50px;
+  text-align: center;
+  background-color: #9DBBD5;
+  /* number input  */
+  color: rgb(24, 76, 207); 
+  border: none;
+  border-radius: 5px;
+  margin: 0 5px;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial=scale=1.0"/>
+        <title>Timer</title>
+        <link rel="stylesheet" href="style.css">
+        <!-- In <head> -->
+        <link rel="stylesheet" href="./css/bootstrap.min.css">
+        <!-- Example: Adding Poppins -->
+        <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    </head>
+
+    <!-- Before </body> -->
+    <script src="./js/bootstrap.bundle.min.js"></script>
+
+    <body>
+        <div id="title-bar">
+            <div id="title-text">Timer</div>
+            <div id="close-btn">
+                <img src="close.jpg" />
+            </div>
+        </div>       
+
+        <div id="main-content">
+            <!-- header -->
+            <h1>Set Timer</h1>
+            <!-- <div id="timer">05:00</div> -->
+
+            <div id="input-area">
+                <input type="number" id="hours" placeholder="00" min="0"> :
+                <input type="number" id="minutes" placeholder="00" min="0"> :
+                <input type="number" id="seconds" placeholder="00" min="0">
+            </div>
+            
+            <div id="timer" style="display: none">00:00:00</div>
+            
+            <button id="startPauseBtn">Start</button>
+            <button id="resetBtn" style="display: none;">Reset</button>
+        </div>
+
+        <script src="renderer.js"></script>
+    </body>
+</html>
